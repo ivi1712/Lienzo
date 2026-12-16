@@ -1,0 +1,35 @@
+import type {ReactNode} from 'react';
+const icons: Record<string, ReactNode> = {
+  logo:<><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M7 10V7h3m4 0h3v3m0 4v3h-3m-4 0H7v-3"/></>,
+  folder:<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>,
+  upload:<><path d="M12 16V4m-5 5 5-5 5 5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></>,
+  file:<><path d="M13 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10z"/><path d="M13 3v7h7M8 14h8m-8 3h6"/></>,
+  arrow:<path d="M5 12h14m-5-5 5 5-5 5"/>,
+  sun:<><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/></>,
+  moon:<path d="M20 15A8 8 0 0 1 9 4a8.6 8.6 0 1 0 11 11Z"/>,
+  copyright:<><circle cx="12" cy="12" r="9"/><path d="M15 9a4 4 0 1 0 0 6"/></>,
+  shield:<><path d="M12 3 4 6v5c0 5 3 8 8 10 5-2 8-5 8-10V6z"/><path d="m9 12 2 2 4-4"/></>,
+  search:<><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></>,
+  'collapse-bar':<path d="M5 6h14m-12 9 5-5 5 5"/>,
+  'expand-bar':<path d="M5 6h14m-12 5 5 5 5-5"/>,
+  prev:<path d="m15 6-6 6 6 6"/>, next:<path d="m9 6 6 6-6 6"/>, close:<path d="m6 6 12 12M6 18 18 6"/>,
+  minus:<path d="M5 12h14"/>, plus:<path d="M5 12h14m-7-7v14"/>,
+  fit:<><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4"/><rect x="8" y="8" width="8" height="8" rx="1"/></>,
+  full:<path d="M9 4H4v5m11-5h5v5m0 6v5h-5m-6 0H4v-5"/>,
+  grid:<path strokeWidth="3" d="M5 5h.01M12 5h.01M19 5h.01M5 12h.01M12 12h.01M19 12h.01M5 19h.01M12 19h.01M19 19h.01"/>,
+  map:<><rect x="3" y="5" width="18" height="14" rx="2"/><rect x="12" y="11" width="6" height="5" rx="1"/></>,
+  home:<path d="m3 11 9-8 9 8m-16-2v11h14V9m-9 11v-6h4v6"/>,
+  hand:<path d="M8 13V6a1.5 1.5 0 0 1 3 0v5-7a1.5 1.5 0 0 1 3 0v7-5a1.5 1.5 0 0 1 3 0v6-3a1.5 1.5 0 0 1 3 0v6a6 6 0 0 1-6 6h-1c-2 0-3-.6-4-2l-5-6a1.5 1.5 0 0 1 2-2l2 2Z"/>,
+  text:<path d="M5 6V4h14v2m-7-2v16m-4 0h8"/>,
+  edit:<path d="m14 5 5 5M4 20l5-1L21 7a2 2 0 0 0-4-4L5 15z"/>,
+  move:<path d="M12 3v18M3 12h18M9 6l3-3 3 3M9 18l3 3 3-3M6 9l-3 3 3 3m12-6 3 3-3 3"/>,
+  trash:<path d="M4 7h16M9 7V4h6v3m3 0-1 13H7L6 7m4 4v5m4-5v5"/>,
+  undo:<path d="m8 6-4 4 4 4m-4-4h10a5 5 0 0 1 0 10h-2"/>,
+  save:<path d="M4 4h13l3 3v13H4zM8 4v6h8V4m-8 16v-6h8v6"/>,
+  library:<path d="M4 4h4v16H4zm5 0h4v16H9zm5 2 4-1 3 14-4 1z"/>,
+  project:<path d="M13 3H5v18h14V9zm0 0v6h6m-7 3v6m-3-3 3 3 3-3"/>,
+  warn:<><path d="m12 3 10 17H2zM12 9v4m0 3h.01"/></>,
+};
+export function Icon({name, size=20}: {name:string; size?:number}) {
+  return <svg aria-hidden="true" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">{icons[name]}</svg>;
+}
